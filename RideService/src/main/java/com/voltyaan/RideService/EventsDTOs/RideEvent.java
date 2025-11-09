@@ -20,6 +20,7 @@ public class RideEvent {
     private String dropoffLocation;
     private Double fare;
     private RideStatus status;
+    //did it to make it work with Kafka serialization
     @JsonIgnore
     private LocalDateTime createdAt;
     @JsonIgnore
