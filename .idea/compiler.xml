@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="TripService" />
+        <module name="RideService" />
+        <module name="PassengerService" />
+        <module name="Service-Discovery" />
+        <module name="APIGateway" />
+        <module name="PaymentService" />
+        <module name="DriverService" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="Voltyaan" target="1.5" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="APIGateway" options="-parameters" />
+      <module name="DriverService" options="-parameters" />
+      <module name="PassengerService" options="-parameters" />
+      <module name="PaymentService" options="-parameters" />
+      <module name="RideService" options="-parameters" />
+      <module name="Service-Discovery" options="-parameters" />
+      <module name="TripService" options="-parameters" />
+    </option>
+  </component>
+</project>
